@@ -4,5 +4,5 @@ python-dotenv==1.0.0
 pydantic==2.4.2
 mistralai==0.0.12
 anthropologic==0.7.0
-ollama==0.1.7
+ollama==0.6.5
 multiversx-sdk==0.3.1
